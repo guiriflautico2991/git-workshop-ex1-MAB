@@ -4,7 +4,17 @@
 #Moot analysis
 
 library(mgcv)
+library(tidyverse)
 
+# Loading the data
 dat <- mtcars
-model_1 <- gam(formula = disp ~ mpg, data = mtcars)
+
+#Single gam model
+model_1 <- gam(formula = disp ~ mpg, data = dat)
 summary(model_1)
+
+# Plots the results
+plot_gam <- ggplot() +
+  geom_point(data = dat, aes(x = mpg, y = disp))
+plot_gam
+  
