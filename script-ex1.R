@@ -6,4 +6,4 @@
 library(mgcv)
 
 dat <- mtcars
-gam(data = mtcars)
+model_1 <- gam(formula = disp ~ mpg, data = mtcars)
