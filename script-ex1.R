@@ -15,6 +15,7 @@ summary(model_1)
 
 # Plots the results
 plot_gam <- ggplot() +
-  geom_point(data = dat, aes(x = mpg, y = disp))
+  geom_point(data = dat, aes(x = mpg, y = disp)) +
+  geom_line(data = dat, aes(x = mpg, y = disp))
 plot_gam
   
