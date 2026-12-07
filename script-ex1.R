@@ -7,3 +7,4 @@ library(mgcv)
 
 dat <- mtcars
 model_1 <- gam(formula = disp ~ mpg, data = mtcars)
+summary(model_1)
